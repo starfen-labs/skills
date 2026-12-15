@@ -1,0 +1,12 @@
+{
+  "name": "starfen",
+  "version": "0.1.0",
+  "description": "Starfen Labs workflows: issues, contributing, pull requests, reviews, releases, and brand.",
+  "author": {
+    "name": "Starfen Labs"
+  },
+  "homepage": "https://github.com/starfen-labs/skills",
+  "repository": "https://github.com/starfen-labs/skills",
+  "license": "MIT",
+  "keywords": ["starfen", "workflow", "pull-request", "release", "brand"]
+}

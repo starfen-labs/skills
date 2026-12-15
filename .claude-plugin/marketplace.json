@@ -1,0 +1,16 @@
+{
+  "name": "starfen-labs",
+  "owner": {
+    "name": "Starfen Labs"
+  },
+  "metadata": {
+    "description": "Shared agent skills for Starfen Labs repositories."
+  },
+  "plugins": [
+    {
+      "name": "starfen",
+      "source": "./plugins/starfen",
+      "description": "Starfen Labs workflows: issues, contributing, pull requests, reviews, releases, and brand."
+    }
+  ]
+}
