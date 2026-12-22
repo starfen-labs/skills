@@ -1,15 +1,14 @@
-name: Validate
+name: Check skills
 
 on:
-  pull_request:
-  push:
-    branches: [main]
+  workflow_call:
 
 permissions:
   contents: read
 
 jobs:
   plugin:
+    name: claude plugin validate
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -24,6 +23,7 @@ jobs:
       - run: claude plugin validate --strict plugins/starfen
 
   skills-spec:
+    name: Agent Skills spec
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
